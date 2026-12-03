@@ -1417,11 +1417,15 @@
           ],
           [
             -1.5964223,
-            47.2252204
+            47.2252433
           ],
           [
-            -1.5968881,
-            47.2249962
+            -1.5966554,
+            47.2250387
+          ],
+          [
+            -1.5968408,
+            47.2249381
           ],
           [
             -1.5967518,
@@ -7921,6 +7925,8 @@
     "name": "Parc floral de la Beaujoire - La Roseraie",
     "opening_hours": "08:30-20:00; Oct 23-Nov 17,Jan 15-Mar 19 08:30-18:30; Nov 18-Jan 14 08:30-17:30",
     "operator": "Ville de Nantes",
+    "operator:type": "government",
+    "operator:wikidata": "Q86693245",
     "wikidata": "Q3364371",
     "wikipedia": "fr:Parc floral de la Beaujoire",
     "id": "way/28675117"

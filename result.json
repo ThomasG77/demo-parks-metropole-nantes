@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-11-30T00:50:05Z",
-    "timestamp_areas_base": "2026-11-29T20:57:05Z",
+    "timestamp_osm_base": "2026-12-03T19:58:27Z",
+    "timestamp_areas_base": "2026-12-03T14:50:31Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -533,6 +533,8 @@
     "name": "Parc floral de la Beaujoire - La Roseraie",
     "opening_hours": "08:30-20:00; Oct 23-Nov 17,Jan 15-Mar 19 08:30-18:30; Nov 18-Jan 14 08:30-17:30",
     "operator": "Ville de Nantes",
+    "operator:type": "government",
+    "operator:wikidata": "Q86693245",
     "wikidata": "Q3364371",
     "wikipedia": "fr:Parc floral de la Beaujoire"
   }
@@ -53475,7 +53477,7 @@
 {
   "type": "node",
   "id": 4222906861,
-  "lat": 47.2252204,
+  "lat": 47.2252433,
   "lon": -1.5964223
 },
 {
@@ -53547,14 +53549,20 @@
 {
   "type": "node",
   "id": 13233379606,
-  "lat": 47.2249962,
-  "lon": -1.5968881
+  "lat": 47.2249381,
+  "lon": -1.5968408
 },
 {
   "type": "node",
   "id": 13724320945,
   "lat": 47.2277434,
   "lon": -1.5925844
+},
+{
+  "type": "node",
+  "id": 14440655109,
+  "lat": 47.2250387,
+  "lon": -1.5966554
 },
 {
   "type": "node",
@@ -91908,6 +91916,7 @@
     4222906863,
     4222906862,
     13233379606,
+    14440655109,
     4222906861,
     4222906860,
     4222906859,
